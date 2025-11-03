@@ -1,0 +1,610 @@
+2025-11-02 18:29:42 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-02 18:29:42 INFO  CustomerFeedback.dao.ProductDAO - Product added successfully: Laptop
+2025-11-02 18:29:42 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-02 18:29:42 INFO  CustomerFeedback.dao.CustomerDAO - Customer added successfully: dinesh@example.com
+2025-11-02 18:29:42 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-02 18:29:42 INFO  CustomerFeedback.dao.FeedbackDAO - Feedback added successfully for customer ID: 1
+2025-11-02 21:00:31 INFO  CustomerFeedback.app.DBConnection - ✅ Database connected successfully!
+2025-11-02 21:00:31 ERROR CustomerFeedback.dao.ProductDAO - ❌ Error fetching all products
+java.sql.SQLSyntaxErrorException: Table 'feedback_system.product' doesn't exist
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:121)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:122)
+	at com.mysql.cj.jdbc.StatementImpl.executeQuery(StatementImpl.java:1200)
+	at CustomerFeedback.dao.ProductDAO.getAllProducts(ProductDAO.java:44)
+	at CustomerFeedback.app.MainApp.main(MainApp.java:26)
+2025-11-02 21:02:18 INFO  CustomerFeedback.app.DBConnection - ✅ Database connected successfully!
+2025-11-02 21:02:18 INFO  CustomerFeedback.dao.ProductDAO - ✅ Fetched 10 products from the database
+2025-11-02 21:03:09 INFO  CustomerFeedback.app.DBConnection - ✅ Database connected successfully!
+2025-11-02 21:03:09 WARN  CustomerFeedback.dao.CustomerDAO - ⚠️ Duplicate email found: null
+2025-11-02 22:08:53 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-02 22:08:53 INFO  CustomerFeedback.dao.ProductDAO - ✅ Fetched 10 products from the database
+2025-11-02 22:09:26 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-02 22:09:26 INFO  CustomerFeedback.dao.CustomerDAO - ✅ Customer added successfully: Dinesh
+2025-11-02 22:09:26 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-02 22:09:26 INFO  CustomerFeedback.dao.ProductDAO - ✅ Fetched 10 products from the database
+2025-11-02 22:10:07 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-02 22:10:07 ERROR CustomerFeedback.dao.FeedbackDAO - ❌ Error adding feedback for customer ID: 0
+java.sql.SQLIntegrityConstraintViolationException: Cannot add or update a child row: a foreign key constraint fails (`feedback_system`.`feedback`, CONSTRAINT `feedback_ibfk_1` FOREIGN KEY (`customer_id`) REFERENCES `customer` (`customer_id`) ON DELETE CASCADE)
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:118)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:122)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:916)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1061)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1009)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeLargeUpdate(ClientPreparedStatement.java:1320)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdate(ClientPreparedStatement.java:994)
+	at CustomerFeedback.dao.FeedbackDAO.addFeedback(FeedbackDAO.java:34)
+	at CustomerFeedback.app.MainApp.main(MainApp.java:74)
+2025-11-02 22:32:49 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-02 22:32:49 INFO  CustomerFeedback.dao.ProductDAO - ✅ Fetched 10 products from the database
+2025-11-02 22:33:02 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-02 22:33:02 INFO  CustomerFeedback.dao.CustomerDAO - ✅ Customer retrieved successfully: dk1@gmail.com
+2025-11-02 22:33:12 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-02 22:33:33 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-02 22:33:33 INFO  CustomerFeedback.dao.ProductDAO - ✅ Fetched 10 products from the database
+2025-11-02 22:33:41 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-02 22:33:41 INFO  CustomerFeedback.dao.CustomerDAO - ✅ Customer retrieved successfully: dk1@gmail.com
+2025-11-02 22:33:51 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-02 22:33:51 INFO  CustomerFeedback.dao.ProductDAO - ✅ Fetched 10 products from the database
+2025-11-02 22:34:12 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-02 22:34:12 ERROR CustomerFeedback.dao.FeedbackDAO - ❌ Error adding feedback for customer ID: 1
+java.sql.SQLSyntaxErrorException: Unknown column 'reply_message' in 'field list'
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:121)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:122)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:916)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1061)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1009)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeLargeUpdate(ClientPreparedStatement.java:1320)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdate(ClientPreparedStatement.java:994)
+	at CustomerFeedback.dao.FeedbackDAO.addFeedback(FeedbackDAO.java:49)
+	at CustomerFeedback.app.MainApp.giveFeedback(MainApp.java:159)
+	at CustomerFeedback.app.MainApp.main(MainApp.java:82)
+2025-11-02 22:38:29 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-02 22:38:29 INFO  CustomerFeedback.dao.ProductDAO - ✅ Fetched 10 products from the database
+2025-11-02 22:38:37 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-02 22:38:37 INFO  CustomerFeedback.dao.CustomerDAO - ✅ Customer retrieved successfully: dk1@gmail.com
+2025-11-02 22:38:43 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-02 22:38:43 INFO  CustomerFeedback.dao.ProductDAO - ✅ Fetched 10 products from the database
+2025-11-02 22:39:03 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-02 22:39:03 ERROR CustomerFeedback.dao.FeedbackDAO - ❌ Error adding feedback for customer ID: 1
+java.sql.SQLSyntaxErrorException: Unknown column 'reply_message' in 'field list'
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:121)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:122)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:916)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1061)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1009)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeLargeUpdate(ClientPreparedStatement.java:1320)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdate(ClientPreparedStatement.java:994)
+	at CustomerFeedback.dao.FeedbackDAO.addFeedback(FeedbackDAO.java:49)
+	at CustomerFeedback.app.MainApp.giveFeedback(MainApp.java:159)
+	at CustomerFeedback.app.MainApp.main(MainApp.java:82)
+2025-11-02 22:43:41 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-02 22:43:41 INFO  CustomerFeedback.dao.ProductDAO - ✅ Fetched 10 products from the database
+2025-11-02 22:43:51 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-02 22:43:51 INFO  CustomerFeedback.dao.CustomerDAO - ✅ Customer retrieved successfully: dk1@gmail.com
+2025-11-02 22:43:56 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-02 22:43:56 INFO  CustomerFeedback.dao.ProductDAO - ✅ Fetched 10 products from the database
+2025-11-02 22:44:12 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-02 22:44:12 INFO  CustomerFeedback.dao.FeedbackDAO - ✅ Feedback added successfully for customer ID: 1 with auto-reply sent
+2025-11-02 22:44:12 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-02 22:44:12 INFO  CustomerFeedback.dao.ReplyDAO - ✅ Reply added successfully for feedback ID: 4 by System
+2025-11-02 23:04:44 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-02 23:24:40 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-02 23:24:40 INFO  CustomerFeedback.dao.ProductDAO - ✅ Fetched 10 products from the database
+2025-11-02 23:24:52 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-02 23:24:52 INFO  CustomerFeedback.dao.CustomerDAO - ✅ Customer retrieved successfully (ID: 1, Email: dk1@gmail.com)
+2025-11-02 23:24:59 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-02 23:24:59 INFO  CustomerFeedback.dao.FeedbackDAO - ✅ Retrieved 3 feedback(s) for customer ID: 1
+2025-11-02 23:25:38 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-02 23:25:38 INFO  CustomerFeedback.dao.CustomerDAO - ✅ Customer updated successfully: 1
+2025-11-02 23:25:48 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-02 23:25:48 INFO  CustomerFeedback.dao.CustomerDAO - ✅ Fetched 1 customers from database
+2025-11-02 23:26:02 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-02 23:26:02 INFO  CustomerFeedback.dao.ProductDAO - ✅ Fetched 10 products from the database
+2025-11-02 23:26:15 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-02 23:26:15 INFO  CustomerFeedback.dao.FeedbackDAO - ✅ Fetched 3 feedback entries from the database
+2025-11-02 23:26:31 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-02 23:26:31 INFO  CustomerFeedback.dao.CustomerDAO - ✅ Customer retrieved successfully (ID: 1, Email: dk1@gmail.com)
+2025-11-02 23:26:50 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-02 23:26:50 INFO  CustomerFeedback.dao.ProductDAO - ✅ Product retrieved successfully: HP Pavilion Laptop
+2025-11-02 23:27:03 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-02 23:27:33 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-02 23:27:33 INFO  CustomerFeedback.dao.ProductDAO - ✅ Fetched 10 products from the database
+2025-11-02 23:27:40 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-02 23:27:40 WARN  CustomerFeedback.dao.CustomerDAO - ⚠️ No customer found with ID: 9
+2025-11-02 23:27:48 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-02 23:27:48 INFO  CustomerFeedback.dao.ProductDAO - ✅ Fetched 10 products from the database
+2025-11-02 23:27:52 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-02 23:27:52 INFO  CustomerFeedback.dao.CustomerDAO - ✅ Customer retrieved successfully (ID: 1, Email: dk1@gmail.com)
+2025-11-02 23:27:59 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-02 23:27:59 INFO  CustomerFeedback.dao.FeedbackDAO - ✅ Feedback retrieved successfully for ID: 2
+2025-11-02 23:43:11 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-02 23:43:11 INFO  CustomerFeedback.dao.ProductDAO - ✅ Fetched 10 products from the database
+2025-11-02 23:43:41 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-02 23:43:41 INFO  CustomerFeedback.dao.CustomerDAO - ✅ Customer added successfully: Naren
+2025-11-02 23:43:41 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-02 23:44:10 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-02 23:44:10 INFO  CustomerFeedback.dao.ProductDAO - ✅ Fetched 10 products from the database
+2025-11-02 23:44:43 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-02 23:44:43 INFO  CustomerFeedback.dao.FeedbackDAO - ✅ Feedback added successfully for customer ID: 2 with auto-reply sent
+2025-11-02 23:44:43 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-02 23:44:43 INFO  CustomerFeedback.dao.ReplyDAO - ✅ Reply added successfully for feedback ID: 5 by System
+2025-11-02 23:52:19 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-02 23:52:19 INFO  CustomerFeedback.dao.FeedbackDAO - ✅ Fetched 4 feedback entries from the database
+2025-11-03 00:38:11 INFO  CustomerFeedback.dao.CustomerDAO - Customer deleted successfully with ID: 1
+2025-11-03 00:38:11 INFO  CustomerFeedback.dao.CustomerDAO - Customer updated successfully: 1
+2025-11-03 00:38:11 WARN  CustomerFeedback.dao.CustomerDAO - No customer found with ID: 100
+2025-11-03 00:38:11 INFO  CustomerFeedback.dao.CustomerDAO - Fetched 1 customers from database
+2025-11-03 00:38:11 INFO  CustomerFeedback.dao.CustomerDAO - Customer retrieved successfully (ID: 1, Email: john@example.com)
+2025-11-03 00:38:11 INFO  CustomerFeedback.dao.CustomerDAO - Customer added successfully: John
+2025-11-03 00:38:11 WARN  CustomerFeedback.dao.CustomerDAO - Duplicate email found: john@example.com
+2025-11-03 00:40:27 INFO  CustomerFeedback.dao.FeedbackDAO - Feedback added successfully for customer ID: 1 with auto-reply sent
+2025-11-03 00:40:27 INFO  CustomerFeedback.dao.FeedbackDAO - Retrieved 1 feedback(s) for customer ID: 1
+2025-11-03 00:40:27 ERROR CustomerFeedback.dao.FeedbackDAO - Error fetching feedback with ID 1
+java.sql.SQLException: DB error
+	at CustomerFeedback.dao.FeedbackDAO.getFeedbackById(FeedbackDAO.java:110)
+	at CustomerFeedback.dao.FeedbackDAOTest.lambda$testGetFeedbackById_SQLException$3(FeedbackDAOTest.java:109)
+	at org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:53)
+	at org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:35)
+	at org.junit.jupiter.api.Assertions.assertThrows(Assertions.java:3111)
+	at CustomerFeedback.dao.FeedbackDAOTest.testGetFeedbackById_SQLException(FeedbackDAOTest.java:109)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.junit.platform.commons.util.ReflectionUtils.invokeMethod(ReflectionUtils.java:728)
+	at org.junit.jupiter.engine.execution.MethodInvocation.proceed(MethodInvocation.java:60)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$ValidatingInvocation.proceed(InvocationInterceptorChain.java:131)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.intercept(TimeoutExtension.java:156)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestableMethod(TimeoutExtension.java:147)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestMethod(TimeoutExtension.java:86)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker$ReflectiveInterceptorCall.lambda$ofVoidMethod$0(InterceptingExecutableInvoker.java:103)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.lambda$invoke$0(InterceptingExecutableInvoker.java:93)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$InterceptedInvocation.proceed(InvocationInterceptorChain.java:106)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.proceed(InvocationInterceptorChain.java:64)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.chainAndInvoke(InvocationInterceptorChain.java:45)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.invoke(InvocationInterceptorChain.java:37)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:92)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:86)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.lambda$invokeTestMethod$7(TestMethodTestDescriptor.java:218)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.invokeTestMethod(TestMethodTestDescriptor.java:214)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:139)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:69)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:151)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.submit(SameThreadHierarchicalTestExecutorService.java:35)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestExecutor.execute(HierarchicalTestExecutor.java:57)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestEngine.execute(HierarchicalTestEngine.java:54)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:198)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:169)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:93)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.lambda$execute$0(EngineExecutionOrchestrator.java:58)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.withInterceptedStreams(EngineExecutionOrchestrator.java:141)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:57)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:103)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:85)
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:47)
+	at org.junit.platform.launcher.core.SessionPerRequestLauncher.execute(SessionPerRequestLauncher.java:63)
+	at com.intellij.junit5.JUnit5IdeaTestRunner.startRunnerWithArgs(JUnit5IdeaTestRunner.java:66)
+	at com.intellij.rt.junit.IdeaTestRunner$Repeater$1.execute(IdeaTestRunner.java:38)
+	at com.intellij.rt.execution.junit.TestsRepeater.repeat(TestsRepeater.java:11)
+	at com.intellij.rt.junit.IdeaTestRunner$Repeater.startRunnerWithArgs(IdeaTestRunner.java:35)
+	at com.intellij.rt.junit.JUnitStarter.prepareStreamsAndStart(JUnitStarter.java:231)
+	at com.intellij.rt.junit.JUnitStarter.main(JUnitStarter.java:55)
+2025-11-03 00:40:27 ERROR CustomerFeedback.dao.FeedbackDAO - Error fetching feedback for customer ID 1
+java.sql.SQLException: DB issue
+	at CustomerFeedback.dao.FeedbackDAO.getFeedbacksByCustomerId(FeedbackDAO.java:143)
+	at CustomerFeedback.dao.FeedbackDAOTest.lambda$testGetFeedbacksByCustomerId_SQLException$4(FeedbackDAOTest.java:135)
+	at org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:53)
+	at org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:35)
+	at org.junit.jupiter.api.Assertions.assertThrows(Assertions.java:3111)
+	at CustomerFeedback.dao.FeedbackDAOTest.testGetFeedbacksByCustomerId_SQLException(FeedbackDAOTest.java:135)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.junit.platform.commons.util.ReflectionUtils.invokeMethod(ReflectionUtils.java:728)
+	at org.junit.jupiter.engine.execution.MethodInvocation.proceed(MethodInvocation.java:60)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$ValidatingInvocation.proceed(InvocationInterceptorChain.java:131)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.intercept(TimeoutExtension.java:156)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestableMethod(TimeoutExtension.java:147)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestMethod(TimeoutExtension.java:86)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker$ReflectiveInterceptorCall.lambda$ofVoidMethod$0(InterceptingExecutableInvoker.java:103)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.lambda$invoke$0(InterceptingExecutableInvoker.java:93)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$InterceptedInvocation.proceed(InvocationInterceptorChain.java:106)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.proceed(InvocationInterceptorChain.java:64)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.chainAndInvoke(InvocationInterceptorChain.java:45)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.invoke(InvocationInterceptorChain.java:37)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:92)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:86)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.lambda$invokeTestMethod$7(TestMethodTestDescriptor.java:218)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.invokeTestMethod(TestMethodTestDescriptor.java:214)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:139)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:69)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:151)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.submit(SameThreadHierarchicalTestExecutorService.java:35)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestExecutor.execute(HierarchicalTestExecutor.java:57)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestEngine.execute(HierarchicalTestEngine.java:54)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:198)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:169)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:93)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.lambda$execute$0(EngineExecutionOrchestrator.java:58)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.withInterceptedStreams(EngineExecutionOrchestrator.java:141)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:57)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:103)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:85)
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:47)
+	at org.junit.platform.launcher.core.SessionPerRequestLauncher.execute(SessionPerRequestLauncher.java:63)
+	at com.intellij.junit5.JUnit5IdeaTestRunner.startRunnerWithArgs(JUnit5IdeaTestRunner.java:66)
+	at com.intellij.rt.junit.IdeaTestRunner$Repeater$1.execute(IdeaTestRunner.java:38)
+	at com.intellij.rt.execution.junit.TestsRepeater.repeat(TestsRepeater.java:11)
+	at com.intellij.rt.junit.IdeaTestRunner$Repeater.startRunnerWithArgs(IdeaTestRunner.java:35)
+	at com.intellij.rt.junit.JUnitStarter.prepareStreamsAndStart(JUnitStarter.java:231)
+	at com.intellij.rt.junit.JUnitStarter.main(JUnitStarter.java:55)
+2025-11-03 00:40:27 ERROR CustomerFeedback.dao.FeedbackDAO - Error adding feedback for customer ID: 1
+java.sql.SQLException: DB error
+	at CustomerFeedback.dao.FeedbackDAO.addFeedback(FeedbackDAO.java:24)
+	at CustomerFeedback.dao.FeedbackDAOTest.lambda$testAddFeedback_SQLException$1(FeedbackDAOTest.java:73)
+	at org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:53)
+	at org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:35)
+	at org.junit.jupiter.api.Assertions.assertThrows(Assertions.java:3111)
+	at CustomerFeedback.dao.FeedbackDAOTest.testAddFeedback_SQLException(FeedbackDAOTest.java:73)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.junit.platform.commons.util.ReflectionUtils.invokeMethod(ReflectionUtils.java:728)
+	at org.junit.jupiter.engine.execution.MethodInvocation.proceed(MethodInvocation.java:60)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$ValidatingInvocation.proceed(InvocationInterceptorChain.java:131)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.intercept(TimeoutExtension.java:156)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestableMethod(TimeoutExtension.java:147)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestMethod(TimeoutExtension.java:86)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker$ReflectiveInterceptorCall.lambda$ofVoidMethod$0(InterceptingExecutableInvoker.java:103)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.lambda$invoke$0(InterceptingExecutableInvoker.java:93)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$InterceptedInvocation.proceed(InvocationInterceptorChain.java:106)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.proceed(InvocationInterceptorChain.java:64)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.chainAndInvoke(InvocationInterceptorChain.java:45)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.invoke(InvocationInterceptorChain.java:37)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:92)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:86)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.lambda$invokeTestMethod$7(TestMethodTestDescriptor.java:218)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.invokeTestMethod(TestMethodTestDescriptor.java:214)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:139)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:69)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:151)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.submit(SameThreadHierarchicalTestExecutorService.java:35)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestExecutor.execute(HierarchicalTestExecutor.java:57)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestEngine.execute(HierarchicalTestEngine.java:54)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:198)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:169)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:93)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.lambda$execute$0(EngineExecutionOrchestrator.java:58)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.withInterceptedStreams(EngineExecutionOrchestrator.java:141)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:57)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:103)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:85)
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:47)
+	at org.junit.platform.launcher.core.SessionPerRequestLauncher.execute(SessionPerRequestLauncher.java:63)
+	at com.intellij.junit5.JUnit5IdeaTestRunner.startRunnerWithArgs(JUnit5IdeaTestRunner.java:66)
+	at com.intellij.rt.junit.IdeaTestRunner$Repeater$1.execute(IdeaTestRunner.java:38)
+	at com.intellij.rt.execution.junit.TestsRepeater.repeat(TestsRepeater.java:11)
+	at com.intellij.rt.junit.IdeaTestRunner$Repeater.startRunnerWithArgs(IdeaTestRunner.java:35)
+	at com.intellij.rt.junit.JUnitStarter.prepareStreamsAndStart(JUnitStarter.java:231)
+	at com.intellij.rt.junit.JUnitStarter.main(JUnitStarter.java:55)
+2025-11-03 00:40:27 ERROR CustomerFeedback.dao.FeedbackDAO - Error updating feedback status for ID: 1
+java.sql.SQLException: DB error
+	at CustomerFeedback.dao.FeedbackDAO.updateFeedbackStatus(FeedbackDAO.java:179)
+	at CustomerFeedback.dao.FeedbackDAOTest.lambda$testUpdateFeedbackStatus_SQLException$7(FeedbackDAOTest.java:159)
+	at org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:53)
+	at org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:35)
+	at org.junit.jupiter.api.Assertions.assertThrows(Assertions.java:3111)
+	at CustomerFeedback.dao.FeedbackDAOTest.testUpdateFeedbackStatus_SQLException(FeedbackDAOTest.java:159)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.junit.platform.commons.util.ReflectionUtils.invokeMethod(ReflectionUtils.java:728)
+	at org.junit.jupiter.engine.execution.MethodInvocation.proceed(MethodInvocation.java:60)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$ValidatingInvocation.proceed(InvocationInterceptorChain.java:131)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.intercept(TimeoutExtension.java:156)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestableMethod(TimeoutExtension.java:147)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestMethod(TimeoutExtension.java:86)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker$ReflectiveInterceptorCall.lambda$ofVoidMethod$0(InterceptingExecutableInvoker.java:103)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.lambda$invoke$0(InterceptingExecutableInvoker.java:93)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$InterceptedInvocation.proceed(InvocationInterceptorChain.java:106)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.proceed(InvocationInterceptorChain.java:64)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.chainAndInvoke(InvocationInterceptorChain.java:45)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.invoke(InvocationInterceptorChain.java:37)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:92)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:86)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.lambda$invokeTestMethod$7(TestMethodTestDescriptor.java:218)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.invokeTestMethod(TestMethodTestDescriptor.java:214)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:139)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:69)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:151)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.submit(SameThreadHierarchicalTestExecutorService.java:35)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestExecutor.execute(HierarchicalTestExecutor.java:57)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestEngine.execute(HierarchicalTestEngine.java:54)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:198)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:169)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:93)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.lambda$execute$0(EngineExecutionOrchestrator.java:58)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.withInterceptedStreams(EngineExecutionOrchestrator.java:141)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:57)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:103)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:85)
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:47)
+	at org.junit.platform.launcher.core.SessionPerRequestLauncher.execute(SessionPerRequestLauncher.java:63)
+	at com.intellij.junit5.JUnit5IdeaTestRunner.startRunnerWithArgs(JUnit5IdeaTestRunner.java:66)
+	at com.intellij.rt.junit.IdeaTestRunner$Repeater$1.execute(IdeaTestRunner.java:38)
+	at com.intellij.rt.execution.junit.TestsRepeater.repeat(TestsRepeater.java:11)
+	at com.intellij.rt.junit.IdeaTestRunner$Repeater.startRunnerWithArgs(IdeaTestRunner.java:35)
+	at com.intellij.rt.junit.JUnitStarter.prepareStreamsAndStart(JUnitStarter.java:231)
+	at com.intellij.rt.junit.JUnitStarter.main(JUnitStarter.java:55)
+2025-11-03 00:40:27 INFO  CustomerFeedback.dao.FeedbackDAO - Feedback status updated to 'REPLIED' for ID: 1
+2025-11-03 00:40:27 INFO  CustomerFeedback.dao.FeedbackDAO - Feedback retrieved successfully for ID: 1
+2025-11-03 00:44:04 INFO  CustomerFeedback.dao.ProductDAO - Fetched 1 products from the database
+2025-11-03 00:44:04 INFO  CustomerFeedback.dao.ProductDAO - Product retrieved successfully: Mouse
+2025-11-03 00:44:04 INFO  CustomerFeedback.dao.ProductDAO - Product added successfully: Laptop
+2025-11-03 00:44:04 INFO  CustomerFeedback.dao.ProductDAO - Product deleted successfully with ID: 1
+2025-11-03 00:46:24 INFO  CustomerFeedback.dao.ProductDAO - Fetched 1 products from the database
+2025-11-03 00:46:24 INFO  CustomerFeedback.dao.ProductDAO - Product retrieved successfully: Keyboard
+2025-11-03 00:46:24 INFO  CustomerFeedback.dao.ProductDAO - Product added successfully: Laptop
+2025-11-03 00:46:24 INFO  CustomerFeedback.dao.ProductDAO - Product deleted successfully with ID: 1
+2025-11-03 00:46:49 INFO  CustomerFeedback.dao.ProductDAO - Fetched 1 products from the database
+2025-11-03 00:46:49 INFO  CustomerFeedback.dao.ProductDAO - Product retrieved successfully: Keyboard
+2025-11-03 00:46:49 INFO  CustomerFeedback.dao.ProductDAO - Product added successfully: Laptop
+2025-11-03 00:46:49 INFO  CustomerFeedback.dao.ProductDAO - Product deleted successfully with ID: 1
+2025-11-03 00:53:48 INFO  CustomerFeedback.dao.ProductDAO - Fetched 1 products from the database
+2025-11-03 00:53:48 INFO  CustomerFeedback.dao.ProductDAO - Product retrieved successfully: Keyboard
+2025-11-03 00:53:48 INFO  CustomerFeedback.dao.ProductDAO - Product added successfully: Laptop
+2025-11-03 00:53:48 INFO  CustomerFeedback.dao.ProductDAO - Product deleted successfully with ID: 1
+2025-11-03 00:56:37 INFO  CustomerFeedback.dao.ReplyDAO - Retrieved 1 replies for feedback ID: 101
+2025-11-03 00:56:37 INFO  CustomerFeedback.dao.ReplyDAO - Reply added successfully for feedback ID: 1 by Admin
+2025-11-03 00:56:37 INFO  CustomerFeedback.dao.ReplyDAO - Reply added successfully for feedback ID: 1 by System
+2025-11-03 09:52:05 INFO  CustomerFeedback.dao.CustomerDAO - Customer deleted successfully with ID: 1
+2025-11-03 09:52:05 INFO  CustomerFeedback.dao.CustomerDAO - Customer updated successfully: 1
+2025-11-03 09:52:05 WARN  CustomerFeedback.dao.CustomerDAO - No customer found with ID: 100
+2025-11-03 09:52:05 INFO  CustomerFeedback.dao.CustomerDAO - Fetched 1 customers from database
+2025-11-03 09:52:05 INFO  CustomerFeedback.dao.CustomerDAO - Customer retrieved successfully (ID: 1, Email: mo@gmail.com)
+2025-11-03 09:52:05 INFO  CustomerFeedback.dao.CustomerDAO - Customer added successfully: John
+2025-11-03 09:52:05 WARN  CustomerFeedback.dao.CustomerDAO - Duplicate email found: mo@gmail.com
+2025-11-03 09:53:57 INFO  CustomerFeedback.dao.ProductDAO - Fetched 1 products from the database
+2025-11-03 09:53:57 INFO  CustomerFeedback.dao.ProductDAO - Product retrieved successfully: Keyboard
+2025-11-03 09:53:57 INFO  CustomerFeedback.dao.ProductDAO - Product added successfully: Laptop
+2025-11-03 09:53:57 INFO  CustomerFeedback.dao.ProductDAO - Product deleted successfully with ID: 1
+2025-11-03 09:56:28 INFO  CustomerFeedback.dao.ProductDAO - Fetched 1 products from the database
+2025-11-03 09:56:28 INFO  CustomerFeedback.dao.ProductDAO - Product retrieved successfully: Keyboard
+2025-11-03 09:56:28 INFO  CustomerFeedback.dao.ProductDAO - Product added successfully: Laptop
+2025-11-03 09:56:28 INFO  CustomerFeedback.dao.ProductDAO - Product deleted successfully with ID: 1
+2025-11-03 09:56:59 INFO  CustomerFeedback.dao.ReplyDAO - Retrieved 1 replies for feedback ID: 101
+2025-11-03 09:56:59 INFO  CustomerFeedback.dao.ReplyDAO - Reply added successfully for feedback ID: 1 by Admin
+2025-11-03 09:56:59 INFO  CustomerFeedback.dao.ReplyDAO - Reply added successfully for feedback ID: 1 by System
+2025-11-03 10:06:08 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-03 10:06:08 INFO  CustomerFeedback.dao.ProductDAO - Fetched 10 products from the database
+2025-11-03 10:06:15 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-03 10:06:15 INFO  CustomerFeedback.dao.CustomerDAO - Customer retrieved successfully (ID: 1, Email: dk1@gmail.com)
+2025-11-03 10:06:21 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-03 10:06:21 INFO  CustomerFeedback.dao.ProductDAO - Fetched 10 products from the database
+2025-11-03 10:06:33 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-03 10:06:33 INFO  CustomerFeedback.dao.FeedbackDAO - Feedback added successfully for customer ID: 1 with auto-reply sent
+2025-11-03 10:06:33 INFO  CustomerFeedback.dao.FeedbackDAO - Reply for your feedback: 
+2025-11-03 10:06:33 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-03 10:06:33 INFO  CustomerFeedback.dao.ReplyDAO - Reply added successfully for feedback ID: 6 by System
+2025-11-03 10:09:57 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-03 10:09:57 INFO  CustomerFeedback.dao.ProductDAO - Fetched 10 products from the database
+2025-11-03 10:10:05 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-03 10:10:05 INFO  CustomerFeedback.dao.CustomerDAO - Customer retrieved successfully (ID: 1, Email: dk1@gmail.com)
+2025-11-03 10:10:07 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-03 10:10:07 INFO  CustomerFeedback.dao.ProductDAO - Fetched 10 products from the database
+2025-11-03 10:10:19 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-03 10:10:19 INFO  CustomerFeedback.dao.FeedbackDAO - Feedback added successfully for customer ID: 1 with auto-reply sent
+2025-11-03 10:10:19 INFO  CustomerFeedback.dao.FeedbackDAO - Reply for your feedback: Thank you for your positive feedback! We're glad you liked the product.
+2025-11-03 10:10:19 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-03 10:10:19 INFO  CustomerFeedback.dao.ReplyDAO - Reply added successfully for feedback ID: 7 by System
+2025-11-03 10:10:35 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-03 10:10:35 INFO  CustomerFeedback.dao.ProductDAO - Fetched 10 products from the database
+2025-11-03 10:10:51 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-03 10:10:51 INFO  CustomerFeedback.dao.FeedbackDAO - Feedback added successfully for customer ID: 1 with auto-reply sent
+2025-11-03 10:10:51 INFO  CustomerFeedback.dao.FeedbackDAO - Reply for your feedback: We're sorry for your experience. Our support team will contact you soon.
+2025-11-03 10:10:51 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-03 10:10:51 INFO  CustomerFeedback.dao.ReplyDAO - Reply added successfully for feedback ID: 8 by System
+2025-11-03 10:23:39 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-03 10:23:39 INFO  CustomerFeedback.dao.ProductDAO - Fetched 10 products from the database
+2025-11-03 10:23:45 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-03 10:23:45 INFO  CustomerFeedback.dao.CustomerDAO - Customer retrieved successfully (ID: 1, Email: dk1@gmail.com)
+2025-11-03 10:23:55 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-03 10:23:55 INFO  CustomerFeedback.dao.ReplyDAO - Retrieved 2 replies for feedback ID: 5
+2025-11-03 10:25:29 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-03 10:25:29 INFO  CustomerFeedback.dao.ProductDAO - Fetched 10 products from the database
+2025-11-03 10:25:37 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-03 10:25:37 INFO  CustomerFeedback.dao.CustomerDAO - Customer retrieved successfully (ID: 1, Email: dk1@gmail.com)
+2025-11-03 10:25:45 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-03 10:25:45 INFO  CustomerFeedback.dao.ReplyDAO - Retrieved 2 replies for feedback ID: 4
+2025-11-03 10:34:55 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-03 10:34:55 INFO  CustomerFeedback.dao.ProductDAO - Fetched 10 products from the database
+2025-11-03 10:40:06 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-03 10:40:06 INFO  CustomerFeedback.dao.CustomerDAO - Customer added successfully: Naren
+2025-11-03 10:40:06 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-03 10:41:21 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-03 10:41:21 INFO  CustomerFeedback.dao.ProductDAO - Fetched 10 products from the database
+2025-11-03 10:42:41 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-03 10:42:41 INFO  CustomerFeedback.dao.FeedbackDAO - Feedback added successfully for customer ID: 1 with auto-reply sent
+2025-11-03 10:42:41 INFO  CustomerFeedback.dao.FeedbackDAO - Reply for your feedback: Thank you for your positive feedback! We're glad you liked the product.
+2025-11-03 10:42:41 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-03 10:42:41 INFO  CustomerFeedback.dao.ReplyDAO - Reply added successfully for feedback ID: 1 by System
+2025-11-03 10:44:12 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-03 10:44:12 INFO  CustomerFeedback.dao.FeedbackDAO - Retrieved 1 feedback(s) for customer ID: 1
+2025-11-03 10:45:33 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-03 10:45:33 INFO  CustomerFeedback.dao.CustomerDAO - Customer updated successfully: 1
+2025-11-03 10:46:07 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-03 10:46:07 INFO  CustomerFeedback.dao.CustomerDAO - Fetched 1 customers from database
+2025-11-03 10:46:58 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-03 10:46:58 INFO  CustomerFeedback.dao.ProductDAO - Fetched 10 products from the database
+2025-11-03 10:47:38 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-03 10:47:38 INFO  CustomerFeedback.dao.FeedbackDAO - Fetched 1 feedback entries from the database
+2025-11-03 10:48:07 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-03 10:48:07 INFO  CustomerFeedback.dao.ReplyDAO - Fetched 2 reply entries from the database
+2025-11-03 10:48:40 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-03 10:48:40 INFO  CustomerFeedback.dao.CustomerDAO - Customer retrieved successfully (ID: 1, Email: naren@gmail.com)
+2025-11-03 10:49:13 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-03 10:49:13 INFO  CustomerFeedback.dao.ProductDAO - Product retrieved successfully: Dell Inspiron 15
+2025-11-03 10:49:52 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-03 10:49:52 INFO  CustomerFeedback.dao.FeedbackDAO - Feedback retrieved successfully for ID: 1
+2025-11-03 10:50:23 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-03 10:50:23 INFO  CustomerFeedback.dao.ReplyDAO - Retrieved 2 replies for feedback ID: 1
+2025-11-03 11:04:18 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-03 11:04:18 INFO  CustomerFeedback.dao.ProductDAO - Fetched 10 products from the database
+2025-11-03 11:05:56 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-03 11:05:56 INFO  CustomerFeedback.dao.CustomerDAO - Customer added successfully: Dinesh
+2025-11-03 11:05:56 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-03 11:06:06 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-03 11:06:06 INFO  CustomerFeedback.dao.ProductDAO - Fetched 10 products from the database
+2025-11-03 11:06:30 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-03 11:06:30 INFO  CustomerFeedback.dao.FeedbackDAO - Feedback added successfully for customer ID: 2 with auto-reply sent
+2025-11-03 11:06:30 INFO  CustomerFeedback.dao.FeedbackDAO - Reply for your feedback: Thank you for your positive feedback! We're glad you liked the product.
+2025-11-03 11:06:30 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-03 11:06:30 INFO  CustomerFeedback.dao.ReplyDAO - Reply added successfully for feedback ID: 2 by System
+2025-11-03 11:07:01 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-03 11:07:01 INFO  CustomerFeedback.dao.ProductDAO - Fetched 10 products from the database
+2025-11-03 11:07:17 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-03 11:07:17 INFO  CustomerFeedback.dao.FeedbackDAO - Feedback added successfully for customer ID: 2 with auto-reply sent
+2025-11-03 11:07:17 INFO  CustomerFeedback.dao.FeedbackDAO - Reply for your feedback: Thank you for your feedback! We'll work on improving our service.
+2025-11-03 11:07:17 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-03 11:07:17 INFO  CustomerFeedback.dao.ReplyDAO - Reply added successfully for feedback ID: 3 by System
+2025-11-03 11:07:33 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-03 11:07:33 INFO  CustomerFeedback.dao.FeedbackDAO - Retrieved 2 feedback(s) for customer ID: 2
+2025-11-03 11:08:12 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-03 11:08:12 INFO  CustomerFeedback.dao.CustomerDAO - Customer updated successfully: 2
+2025-11-03 11:08:26 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-03 11:08:26 INFO  CustomerFeedback.dao.CustomerDAO - Fetched 2 customers from database
+2025-11-03 11:08:35 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-03 11:08:35 INFO  CustomerFeedback.dao.ProductDAO - Fetched 10 products from the database
+2025-11-03 11:08:45 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-03 11:08:45 INFO  CustomerFeedback.dao.FeedbackDAO - Fetched 3 feedback entries from the database
+2025-11-03 11:08:54 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-03 11:08:54 INFO  CustomerFeedback.dao.ReplyDAO - Fetched 6 reply entries from the database
+2025-11-03 11:09:04 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-03 11:09:04 INFO  CustomerFeedback.dao.FeedbackDAO - Fetched 3 feedback entries from the database
+2025-11-03 11:09:19 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-03 11:09:19 INFO  CustomerFeedback.dao.CustomerDAO - Customer retrieved successfully (ID: 1, Email: naren@gmail.com)
+2025-11-03 11:09:35 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-03 11:09:35 INFO  CustomerFeedback.dao.ProductDAO - Product retrieved successfully: OnePlus 12
+2025-11-03 11:09:51 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-03 11:09:51 INFO  CustomerFeedback.dao.FeedbackDAO - Feedback retrieved successfully for ID: 2
+2025-11-03 11:10:04 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-03 11:10:04 INFO  CustomerFeedback.dao.ReplyDAO - Retrieved 2 replies for feedback ID: 2
+2025-11-03 11:10:18 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-03 11:10:18 INFO  CustomerFeedback.dao.ProductDAO - Fetched 10 products from the database
+2025-11-03 11:10:29 INFO  CustomerFeedback.app.DBConnection - Database connected successfully!
+2025-11-03 11:10:29 INFO  CustomerFeedback.dao.CustomerDAO - Customer retrieved successfully (ID: 1, Email: naren@gmail.com)

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Feedback System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <h1>💬 Customer Feedback System</h1>
+</header>
+
+<main>
+    <section class="card">
+        <h2>🧍 Register Customer</h2>
+        <input type="text" id="custName" placeholder="Enter Name">
+        <input type="email" id="custEmail" placeholder="Enter Email">
+        <input type="text" id="custPhone" placeholder="Enter Phone">
+        <button onclick="registerCustomer()">Register</button>
+    </section>
+
+    <section class="card">
+        <h2>🛒 Give Feedback</h2>
+        <input type="number" id="productId" placeholder="Product ID">
+        <input type="number" id="customerId" placeholder="Customer ID">
+        <input type="number" id="rating" placeholder="Rating (1-5)">
+        <textarea id="comment" placeholder="Enter your feedback"></textarea>
+        <button onclick="submitFeedback()">Submit Feedback</button>
+    </section>
+
+    <section class="card">
+        <h2>📦 View Product / Feedback / Reply</h2>
+        <input type="number" id="searchId" placeholder="Enter ID to Search">
+        <select id="viewType">
+            <option value="product">Product</option>
+            <option value="customer">Customer</option>
+            <option value="feedback">Feedback</option>
+            <option value="reply">Reply</option>
+        </select>
+        <button onclick="fetchData()">View Details</button>
+
+        <div id="output" class="output"></div>
+    </section>
+</main>
+
+<footer>
+    <p>© 2025 Customer Feedback System | Developed by DK</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
